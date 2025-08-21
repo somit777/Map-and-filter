@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Students with Grades > 80</title>
+</head>
+<body>
+  <h2>Students Above 80 Marks</h2>
+  <div id="output"></div>
+
+  <script>
+    // List of students with name and grade
+    const students = [
+      { name: "Aman", grade: 75 },
+      { name: "Riya", grade: 85 },
+      { name: "Vikram", grade: 90 },
+      { name: "Sita", grade: 65 },
+      { name: "John", grade: 82 }
+    ];
+
+    // Filter students with grade > 80
+    const passedStudents = students.filter(student => student.grade > 80);
+
+    // Map to get only names
+    const names = passedStudents.map(student => student.name);
+
+    // Display result
+    document.getElementById("output").innerHTML = 
+      "Students with grades above 80: <br>" + names.join(", ");
+  </script>
+</body>
+</html>
